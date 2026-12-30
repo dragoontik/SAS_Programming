@@ -1,0 +1,33 @@
+                                               Gender Binomial Exact test       06:11 Wednesday, December 30, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              Female          12       60.00            12        60.00
+                              Male             8       40.00            20       100.00
+
+
+                                                  Binomial Proportion
+                                                    gender = Female
+
+                                                 Proportion      0.6000
+                                                 ASE             0.1095
+
+                                     Confidence Limits for the Binomial Proportion
+                                                  Proportion = 0.6000
+
+                                    Type                       95% Confidence Limits
+
+                                    Clopper-Pearson (Exact)    0.3605         0.8088
+
+                                              Test of H0: Proportion = 0.5
+
+                                            ASE under H0              0.1118
+                                            Z                         0.8944
+                                            One-sided Pr >  Z         0.1855
+                                            Two-sided Pr > |Z|        0.3711
+
+                                                    Sample Size = 20
+

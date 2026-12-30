@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_systematic_sample",
+  "source_file": "Statistical Analysis Procedures/Systematic_Random_Sampling.sas",
+  "source_blob_sha": "d50a17ff100882eeb946a15c454a8663892bcfef",
+  "source_commit": "50ed10c6294ee053405d5da0f8ece99f0ea83404",
+  "notes": "the sashelp.air systematic-sample example; generic template step omitted"
+}

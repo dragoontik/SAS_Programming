@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_do_loop_savings",
+  "source_file": "Data Management Procedures/DO_Loop_SAS.sas",
+  "source_blob_sha": "a95ba15feea68940154cb995652ca99da95b7668",
+  "source_commit": "50ed10c6294ee053405d5da0f8ece99f0ea83404",
+  "notes": "the three self-contained DO-loop examples (YearlySavings, retirement x2); template fragments and the pg2 example omitted"
+}
