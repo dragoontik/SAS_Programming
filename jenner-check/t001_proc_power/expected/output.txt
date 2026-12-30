@@ -1,0 +1,314 @@
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     1
+
+                                                  The POWER Procedure
+                                         Two-Sample t Test for Mean Difference
+
+                                                Fixed Scenario Elements
+
+                                               Distribution        Normal
+                                               Method               Exact
+                                               Group 1 Mean            10
+                                               Group 2 Mean            15
+                                               Standard Deviation      15
+                                               Nominal Power          0.8
+                                               Number of Sides          2
+                                               Null Difference          0
+                                               Alpha                 0.05
+
+                                                  Computed N per Group
+
+                                                  Actual   N per
+                                                   Power   Group
+
+                                                   0.802     143
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     2
+
+                                                  The POWER Procedure
+                                         Two-Sample t Test for Mean Difference
+
+                                                Fixed Scenario Elements
+
+                                              Distribution         Normal
+                                              Method                Exact
+                                              Group 1 Mean             10
+                                              Group 2 Mean             15
+                                              Standard Deviation       15
+                                              Group 1 Sample Size     150
+                                              Group 2 Sample Size     150
+                                              Number of Sides           2
+                                              Null Difference           0
+                                              Alpha                  0.05
+
+                                                     Computed Power
+
+                                                     Power
+
+                                                     0.821
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     3
+
+                                                  The POWER Procedure
+                                         Two-Sample t Test for Mean Difference
+
+                                                Fixed Scenario Elements
+
+                                              Distribution         Normal
+                                              Method                Exact
+                                              Group 1 Mean             10
+                                              Group 2 Mean             15
+                                              Standard Deviation       15
+                                              Group 1 Sample Size     150
+                                              Group 2 Sample Size     100
+                                              Number of Sides           2
+                                              Null Difference           0
+                                              Alpha                  0.05
+
+                                                     Computed Power
+
+                                                     Power
+
+                                                     0.730
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     4
+
+                                                  The POWER Procedure
+                                         Two-Sample t Test for Mean Difference
+
+                                                Fixed Scenario Elements
+
+                                               Distribution        Normal
+                                               Method               Exact
+                                               Standard Deviation       1
+                                               Nominal Power          0.8
+                                               Number of Sides          2
+                                               Null Difference          0
+                                               Alpha                 0.05
+
+                                                 Computed N per Group
+
+                                                     Mean   Actual   N per
+                                             Index   Diff    Power   Group
+
+                                                 1    0.3    0.801     176
+                                                 2    0.4    0.804     100
+                                                 3    0.5    0.801      64
+                                                 4    0.6    0.804      45
+                                                 5    0.7    0.812      34
+                                                 6    0.8    0.807      26
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     5
+
+                                                  The POWER Procedure
+                                         Two-Sample t Test for Mean Difference
+
+                                                Fixed Scenario Elements
+
+                                                Distribution     Normal
+                                                Method            Exact
+                                                Mean Difference     0.5
+                                                Nominal Power       0.8
+                                                Number of Sides       2
+                                                Null Difference       0
+                                                Alpha              0.05
+
+                                                  Computed N per Group
+
+                                                      Std   Actual   N per
+                                              Index   Dev    Power   Group
+
+                                                  1   0.5    0.807      17
+                                                  2   0.6    0.807      24
+                                                  3   0.7    0.803      32
+                                                  4   0.8    0.808      42
+                                                  5   0.9    0.801      52
+                                                  6   1.0    0.801      64
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     6
+
+                                                  The POWER Procedure
+                                         Two-Sample t Test for Mean Difference
+
+                                                Fixed Scenario Elements
+
+                                               Distribution        Normal
+                                               Method               Exact
+                                               Mean Difference        0.5
+                                               Standard Deviation       1
+                                               Number of Sides          2
+                                               Null Difference          0
+                                               Alpha                 0.05
+
+                                                  Computed N per Group
+
+                                                    Nominal   Actual   N per
+                                            Index     Power    Power   Group
+
+                                                1       0.5    0.504      32
+                                                2       0.6    0.609      41
+                                                3       0.7    0.706      51
+                                                4       0.8    0.801      64
+                                                5       0.9    0.903      86
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     7
+
+                                                  The POWER Procedure
+                                          Equivalence Test for Mean Difference
+
+                                                Fixed Scenario Elements
+
+                                            Distribution             Normal
+                                            Method                    Exact
+                                            Lower Equivalence Bound       2
+                                            Upper Equivalence Bound       5
+                                            Mean Difference               4
+                                            Standard Deviation            8
+                                            Nominal Power               0.8
+                                            Alpha                      0.05
+                                            Group 1 Weight                1
+                                            Group 2 Weight                1
+
+                                                    Computed N Total
+
+                                                    Actual       N
+                                                     Power   Total
+
+                                                     0.800    1588
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     8
+
+                                                  The POWER Procedure
+                                   Pearson Chi-square Test for Proportion Difference
+
+                                                Fixed Scenario Elements
+
+                                  Distribution                       Asymptotic normal
+                                  Method                          Normal approximation
+                                  Reference (Group 1) Proportion                   0.3
+                                  Odds Ratio                                         2
+                                  Nominal Power                                    0.8
+                                  Number of Sides                                    2
+                                  Null Odds Ratio                                    1
+                                  Alpha                                           0.05
+                                  Group 1 Weight                                     1
+                                  Group 2 Weight                                     1
+
+                                                    Computed N Total
+
+                                                    Actual       N
+                                                     Power   Total
+
+                                                     0.801     282
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026     9
+
+                                                  The POWER Procedure
+                                   Pearson Chi-square Test for Proportion Difference
+
+                                                Fixed Scenario Elements
+
+                                  Distribution                       Asymptotic normal
+                                  Method                          Normal approximation
+                                  Reference (Group 1) Proportion                   0.3
+                                  Proportion Difference                            0.2
+                                  Nominal Power                                    0.8
+                                  Number of Sides                                    2
+                                  Null Proportion Difference                         0
+                                  Alpha                                           0.05
+                                  Group 1 Weight                                     1
+                                  Group 2 Weight                                     1
+
+                                                    Computed N Total
+
+                                                    Actual       N
+                                                     Power   Total
+
+                                                     0.800     186
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026    10
+
+                                                  The POWER Procedure
+                                  Fisher's Exact Conditional Test for Two Proportions
+
+                                                Fixed Scenario Elements
+
+                                    Distribution                   Exact conditional
+                                    Method              Walters normal approximation
+                                    Group 1 Proportion                          0.35
+                                    Group 2 Proportion                          0.15
+                                    Nominal Power                                0.8
+                                    Number of Sides                                2
+                                    Alpha                                       0.05
+                                    Group 1 Weight                                 1
+                                    Group 2 Weight                                 1
+
+                                                    Computed N Total
+
+                                                    Actual       N
+                                                     Power   Total
+
+                                                     0.801     162
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026    11
+
+                                                  The POWER Procedure
+                                   Likelihood Ratio Chi-square Test for One Predictor
+
+                                                Fixed Scenario Elements
+
+                               Method                         Shieh-O'Brien approximation
+                               Response Probability                                   0.7
+                               Test Predictor                                           X
+                               Odds Ratio for Test Predictor                          2.5
+                               Unit for Test Pred Odds Ratio                            1
+                               Nominal Power                                          0.8
+                               Alpha                                                 0.05
+
+                                                    Computed N Total
+
+                                                Total N   Actual       N
+                                                   Bins    Power   Total
+
+                                                      2    0.801     181
+
+
+                                                   The Jenner System            06:11 Wednesday, December 30, 2026    12
+
+                                                  The POWER Procedure
+                                         Log-Rank Test for Two Survival Curves
+
+                                                Fixed Scenario Elements
+
+                          Method                                 Lakatos normal approximation
+                          Form of Survival Curve 1                                Exponential
+                          Form of Survival Curve 2                                Exponential
+                          Accrual Time                                                      2
+                          Total Time                                                        4
+                          Reference Survival Exponential Hazard                           0.7
+                          Hazard Ratio                                                    1.5
+                          Nominal Power                                                   0.8
+                          Number of Sides                                                   2
+                          Number of Time Sub-Intervals                                     12
+                          Group 1 Loss Exponential Hazard                                   0
+                          Group 2 Loss Exponential Hazard                                   0
+                          Alpha                                                          0.05
+                          Group 1 Weight                                                    1
+                          Group 2 Weight                                                    1
+
+                                                    Computed N Total
+
+                                                    Actual       N
+                                                     Power   Total
+
+                                                     0.801     210
+

@@ -1,0 +1,190 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3
+4
+5          /* T test for n in both groups */
+6          proc power;
+7          twosamplemeans test=diff
+8          groupmeans = 10 | 15
+9          stddev = 15
+10         npergroup = .
+11         power = 0.8;
+12         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+13
+14
+15         /* T test for power with two defined groups */
+16         proc power;
+17         twosamplemeans test=diff
+18         groupmeans = 10 | 15
+19         stddev = 15
+20         groupns = (150 150)
+21         power = .;
+22         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24
+25         /* T test for power unequal groups How it effects power */
+26         proc power;
+27         twosamplemeans test=diff
+28         groupmeans = 10 | 15
+29         stddev = 15
+30         groupns = (150 100)
+31         power = .;
+32         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33
+34
+35         /* gives multiple mean differences by 0.1 incrememnts n per group */
+36         proc power;
+37         twosamplemeans test=diff
+38         meandiff = 0.3 to 0.8 by 0.1
+39         stddev = 1
+40         power = 0.80
+41         npergroup = . ;
+42         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+43
+44
+45         /* T test with incremented standard deviation sample size per_group */
+46         proc power;
+47         twosamplemeans test=diff
+48         meandiff = 0.5
+49         stddev = 0.5 to 1.0 by 0.1
+50         power = 0.80
+51         npergroup = . ;
+52         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+53
+54
+55         /* T test increments the desired power to get sample size */
+56         proc power;
+57         twosamplemeans test=diff
+58         meandiff = 0.5
+59         stddev = 1.0
+60         power = 0.5 to 0.9 by 0.1
+61         npergroup = . ;
+62         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+63
+64
+65         /* T test equivalence with mean diff 4 looking for N_total */
+66         proc power;
+67         twosamplemeans test=equiv_diff
+68         lower = 2
+69         upper = 5
+70         meandiff = 4
+71         stddev = 8
+72         ntotal = .
+73         power = 0.8;
+74         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+75
+76
+77         /* The chi-square comparing odds ratios sample size */
+78         proc power;
+79         twosamplefreq test=pchi
+80         oddsratio = 2.0
+81         refproportion = 0.3
+82         power = 0.8
+83         ntotal = .;
+84         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85
+86
+87         /* tests difference in proportions sample size */
+88         proc power;
+89         twosamplefreq test=pchi
+90         proportiondiff = 0.2
+91         refproportion = 0.3
+92         power = 0.8
+93         ntotal = .;
+94         run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+95
+96
+97         /* compares two proportions directly between groups */
+98         proc power;
+99         twosamplefreq test=fisher
+100        groupproportions = (0.35 0.15)
+101        power = 0.8
+102        ntotal = .;
+103        run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+104
+105
+106        /* logistic regression sample size for odds ratio */
+107        proc power;
+108        logistic
+109        alpha = 0.05
+110        vardist ('X') = binomial (0.5, 1)
+111        testpredictor = 'X'
+112        testoddsratio = 2.5
+113        responseprob = 0.70
+114        power = 0.8
+115        ntotal = .;
+116        run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+117
+118        /* survival analysis sample size */
+119        proc power;
+120        twosamplesurvival test = logrank
+121        hazardratio = 1.5
+122        refsurvexphazard = 0.7
+123        accrualtime = 2
+124        totaltime = 4
+125        power = 0.80
+126        ntotal = .;
+127        run;
+NOTE: PROCEDURE POWER used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+128
+129

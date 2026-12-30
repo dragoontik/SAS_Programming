@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-30T06:11:25.017944Z",
+  "_captured_run_id": "r_f5981b9925674c2da1d37856e03c3ee2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BASEBALL has 6 observations and 6 variables.",
+    "NOTE: There were 6 observations read from the data set WORK.BASEBALL.",
+    "NOTE: The data set WORK.BASEBALL has 6 observations and 7 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

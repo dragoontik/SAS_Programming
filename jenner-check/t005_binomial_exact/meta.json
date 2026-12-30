@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_binomial_exact",
+  "source_file": "Statistical Analysis Procedures/Binomial Exact Confidence Intervals.sas",
+  "source_blob_sha": "c3033a4cfb2d6bf4fdddc5f601994d512a2c5c78",
+  "source_commit": "50ed10c6294ee053405d5da0f8ece99f0ea83404",
+  "notes": "script verbatim; Liver data replaced by a 20-row inline mock gender column"
+}

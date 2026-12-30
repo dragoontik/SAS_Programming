@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_dropmiss",
+  "source_file": "Macros/DROPMISS Macro.sas",
+  "source_blob_sha": "e14eaca187d952370447dfaafda2acaa5c4b7c89",
+  "source_commit": "50ed10c6294ee053405d5da0f8ece99f0ea83404",
+  "notes": "DROPMISS macro verbatim; baseball.csv import replaced by a 6-row inline mock dataset"
+}
